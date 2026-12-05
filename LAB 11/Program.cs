@@ -1,8 +1,8 @@
-﻿Console.Write("Введите название учебника: ");
+Console.Write("введите назва учебника: ");
 string title = Console.ReadLine()!;
-Console.Write("Введите количество страниц: ");
+Console.Write("количество страниц: ");
 int str = int.Parse(Console.ReadLine()!);
-Console.Write("Введите цену учебника: ");
+Console.Write("цена учебника: ");
 double price = double.Parse(Console.ReadLine()!);
 
 Book textbook = new Book(title, str, price);
@@ -12,13 +12,13 @@ Console.WriteLine();
 
 
 
-Console.Write("Введите название учебника: ");
+Console.Write("название учебника: ");
 title = Console.ReadLine()!;
-Console.Write("Введите количество страниц: ");
+Console.Write("количество страниц: ");
 str = int.Parse(Console.ReadLine()!);
-Console.Write("Введите цену учебника: ");
+Console.Write("цену учебника: ");
 price = double.Parse(Console.ReadLine()!);
-Console.Write("Введите год издания (P): ");
+Console.Write("год издания: ");
 int year = int.Parse(Console.ReadLine()!);
 
 booklow publishedTextbook = new booklow(title, str, price, year);
