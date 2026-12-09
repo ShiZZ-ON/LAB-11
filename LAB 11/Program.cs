@@ -1,3 +1,5 @@
+//вариант 5 - базовый уровень
+
 Console.Write("введите назва учебника: ");
 string title = Console.ReadLine()!;
 Console.Write("количество страниц: ");
